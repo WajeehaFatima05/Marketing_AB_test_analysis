@@ -1,3 +1,5 @@
+
+-- schema name is marketing_ab_test
 USE marketing_ab_test;
 
 CREATE TABLE marketing_abs

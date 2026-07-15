@@ -1,9 +1,12 @@
 from statsmodels.stats.proportion import proportions_ztest
 
-conversions = [14423, 420]
-total = [564577, 23524]
+# conversions: [ad group, psa group]
+count_of_conversions = [14423, 420]
 
-z_stat, p_value = proportions_ztest(conversions,total)
+# total people: [ad group, psa group]
+no_of_obs = [564577, 23524]
+
+z_stat, p_value = proportions_ztest(count_of_conversions,no_of_obs)
 
 print("z statistic :", z_stat)
 print("p value:", p_value)
